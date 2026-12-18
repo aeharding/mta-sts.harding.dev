@@ -1,4 +1,5 @@
 version: STSv1
 mode: enforce
 mx: mail.harding.dev
+mx: mail-backup.harding.dev
 max_age: 604800
